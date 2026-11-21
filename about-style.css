@@ -1,0 +1,339 @@
+/* RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial Black', sans-serif;
+    background-color: #161b26; /* Navy gelap sesuai desain */
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.section-heading {
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0d0b0c;
+    padding: 15px 20px;
+}
+
+.navbar img {
+    height: 50px;
+}
+
+.navbar nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 12px;
+    transition: transform 0.2s;
+}
+
+.navbar nav a:hover{
+    color: #414d91;
+    transform: scale(75%);
+}
+
+/* =========================================
+    SECTION 1: ABOUT US
+   ========================================= */
+.about-section {
+    padding: 20px 0px;
+    padding-bottom: 120px;
+    background-image: url('Aset/event_playtest_1.jpg');
+    background-size: cover;
+    background-position: center;
+    background: 
+    linear-gradient(to bottom, #181e2b 0%, rgba(22, 27, 38, 0.75) 50%, #161b26 100%),
+    url('Aset/event_playtest_1.jpg') center/cover no-repeat;
+}
+
+.about-banner {
+    background-color: #191F2B;
+    background-position: relative;
+    padding: 44px 0;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.about-logo-box {
+    flex: 0 0 30%;
+    display: flex;
+    justify-content: center;
+}
+
+.about-logo-box img {
+    max-width: 200px;
+    width: 100%;
+    height: auto;
+}
+
+.about-text {
+    flex: 1;
+    font-family: 'Arial', sans-serif;
+}
+
+.about-text p {
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: #d8dde6;
+    max-width: 520px;
+}
+
+/* Area gelap redup di bawah About Us (bisa diisi background screenshot game) */
+.about-showcase-bg {
+    height: 280px;
+}
+
+/* =========================================
+    SECTION 2: OUR STORY
+   ========================================= */
+.story-section {
+    padding: 40px 0 110px 0;
+    background-color: #161b26;
+}
+
+.story-strip-wrapper {
+    position: relative;
+    margin-top: 20px;
+}
+
+/* Strip putih membentang dari area container ke ujung kanan layar */
+.story-white-strip {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 92%;
+    height: 170px;
+    background-color: #f4f5f7;
+    z-index: 1;
+}
+
+.story-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: flex-start;
+    gap: 44px;
+    padding-top: 22px;
+}
+
+.story-poster {
+    flex: 0 0 210px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+    background-color: #222;
+}
+
+.story-poster img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.story-text {
+    flex: 1;
+    padding-top: 4px;
+}
+
+.story-text p {
+    font-size: 0.88rem;
+    line-height: 1.65;
+    color: #1a1e29; /* Teks gelap kontras di atas strip putih */
+    font-weight: 500;
+    max-width: 600px;
+    font-family: 'Arial', sans-serif;
+}
+
+/* =========================================
+    SECTION 3: CTA (CHECK OUT OUR GAMES)
+   ========================================= */
+.cta-section {
+    position: relative;
+    height: 440px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    /* Ganti url dengan gambar kolase miring game-game kamu */
+    background: url('Aset/game_collage.png') center/cover no-repeat;
+}
+
+.cta-bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        #161b26 0%,
+        rgba(22, 27, 38, 0.82) 30%,
+        rgba(22, 27, 38, 0.88) 100%
+    );
+    z-index: 1;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 20px;
+}
+
+.cta-title {
+    font-size: 2.35rem;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: 1px;
+    color: #ffffff;
+    margin-bottom: 32px;
+    text-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+/* Tombol HERE! + Aksen Segitiga Oranye */
+.cta-btn-wrapper {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cta-btn-wrapper:hover {
+    transform: scale(1.06);
+}
+
+.cta-accent-shape {
+    position: absolute;
+    top: -12px;
+    left: -24px;
+    right: -24px;
+    bottom: -10px;
+    background-color: #f37021; /* Oranye cerah sesuai mockup */
+    clip-path: polygon(16% 0%, 100% 38%, 88% 100%, 0% 82%);
+    z-index: 1;
+    transition: transform 0.25s ease;
+}
+
+.cta-btn-wrapper:hover .cta-accent-shape {
+    transform: rotate(-2deg) scale(1.04);
+}
+
+.cta-btn-box {
+    position: relative;
+    z-index: 2;
+    display: inline-block;
+    background-color: #161b26;
+    color: #ffffff;
+    font-size: 1.55rem;
+    font-weight: 800;
+    font-style: italic;
+    padding: 12px 44px;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+
+/* FOOTER */
+.footer {
+    background-color: #0d0b0c;
+    color: white;
+    padding: 30px 40px;
+    padding-bottom: 80px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.footer-logo {
+    height: 35px;
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.social-btn {
+    flex: 1;
+    background-color: #d97706;
+    color: #000000;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.copyright {
+    text-align: center;
+    font-size: 11px;
+    color: #888;
+    font-family: sans-serif;
+}
+
+/* =========================================
+    RESPONSIVE (HP & TABLET)
+   ========================================= */
+@media (max-width: 768px) {
+        .navbar {
+        padding: 0 20px;
+        gap: 20px;
+        justify-content: space-between;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .about-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 28px;
+    }
+
+    .story-white-strip {
+        width: 100%;
+        height: 100%;
+    }
+
+    .story-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 28px 24px;
+    }
+
+    .story-poster {
+        flex: 0 0 auto;
+        width: 180px;
+    }
+
+    .cta-title {
+        font-size: 1.65rem;
+    }
+}
