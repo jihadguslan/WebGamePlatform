@@ -4,36 +4,41 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Marble Storm - OMO Studio</title>
-  <script src="logic.js"></script>
-  <link rel="stylesheet" href="game-info-style.css">
+  <link rel="stylesheet" href="../Style/global-style.css">
+  <link rel="stylesheet" href="../Style/game-info-style.css">
   <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 </head>
+
 <body onload="loadGameList()">
   
   <!-- NAVBAR -->
   <header class="navbar">
     <a href="index.html">
-            <img src="Aset/omo-logo.png"alt="OMO Studio">
+        <img src="../Aset/omo-logo.png"alt="OMO Studio">
     </a>
     <nav>
-      <a href="index.html">HOME</a>
-      <a href="#">NEWS</a>
-      <a href="game-list.html">GAMES</a>
-      <a href="#">CAREER</a>
-      <a href="about.html">ABOUT</a>
-    </nav>
+        <a href="index.html">HOME</a>
+        <a href="news.html">NEWS</a>
+        <a href="game-list.html">GAMES</a>
+        <a href="merch.html">MERCH</a>
+        <a href="career.html">CAREER</a>
+        <a href="about.html">ABOUT</a>
+        </nav>
   </header>
 
-  <section class="games-container">
-    <h1 class="page-title" data-aos="fade-down" data-aos-duration="1000">OUR GAMES</h1>
-    <div class="game-list-class" id="game-list" data-aos="fade-up" data-aos-duration="1000">
-      <!-- Game items will be dynamically inserted here -->
-    </div>
+  <section class="page-body">
+    <section class="games-container">
+      <h1 class="page-title" data-aos="fade-down" data-aos-duration="1000">OUR GAMES</h1>
+      <div class="game-list-class" id="game-list" data-aos="fade-up" data-aos-duration="1000">
+        <!-- Game items will be dynamically inserted here -->
+      </div>
+    </section>
   </section>
+  
   <!-- FOOTER -->
   <footer class="footer">
     <div class="footer-top">
-      <img src="Aset/omo-logo.png" alt="OMO Studio" class="footer-logo">
+      <img src="../Aset/omo-logo.png" alt="OMO Studio" class="footer-logo">
       <span class="footer-title">FOLLOW OUR JOURNEY!</span>
     </div>
 
@@ -46,12 +51,12 @@
 
     <p class="copyright">&copy; 2026 OMO Studio. All rights reserved.</p>
   </footer>
-  <script type="text/javascript" src="vanila-tilt.js"></script>
+  <script type="text/javascript" src="../Logic/vanila-tilt.js"></script>
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script>
     AOS.init();
   </script>
-  <script src="game-database.js"></script>
-  <script src="game-card-spawner.js"></script>
+  <script src="../Data/game-database.js"></script>
+  <script src="../Logic/game-card-spawner.js"></script>
 </body>
 </html>

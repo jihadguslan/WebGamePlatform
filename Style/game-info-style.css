@@ -6,36 +6,12 @@
   font-family: 'Arial Black', sans-serif;
 }
 
-body {
-  background-color: #161b26; /* Warna kuning latar belakang */
-  color: #000;
+.page-body {
+  background-color: #FD8D00; /* Warna kuning latar belakang */
+  color: #ffffff;
+  padding: 20px;
 }
 
-/* NAVBAR */
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #0d0b0c;
-  padding: 15px 20px;
-}
-
-.navbar img {
-  height: 50px;
-}
-
-.navbar nav a {
-  color: #fff;
-  text-decoration: none;
-  margin-left: 20px;
-  font-size: 12px;
-  transition: transform 0.2s;
-}
-
-.navbar nav a:hover{
-  color: #83370b;
-  transform: scale(75%);
-}
 .page-title {
   font-size: 28px;
   font-weight: bold;
@@ -173,6 +149,7 @@ body {
   background: linear-gradient(to bottom, #ffea0000, #fffb00);
   pointer-events: none; 
 }
+
 .game-logo {
   max-width: 350px;
   align-items: center;
@@ -188,9 +165,8 @@ body {
   box-shadow: 3px 3px 0px #000;
   transition: transform 0.2s;
 }
-
 .btn-play:hover {
-  transform: scale(1.05);
+  transform: translateY(-3px);
 }
 
 /* 2. ABOUT SECTION */
@@ -252,46 +228,3 @@ body {
   color: white;
 }
 
-
-/* FOOTER */
-.footer {
-  background-color: #0d0b0c;
-  color: white;
-  padding: 30px 40px;
-  padding-bottom: 80px;
-}
-
-.footer-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 20px;
-}
-
-.footer-logo {
-  height: 35px;
-}
-
-.social-links {
-  display: flex;
-  gap: 15px;
-  margin-bottom: 25px;
-}
-
-.social-btn {
-  flex: 1;
-  background-color: #d97706;
-  color: #000;
-  text-decoration: none;
-  text-align: center;
-  padding: 10px;
-  font-weight: bold;
-  border-radius: 4px;
-}
-
-.copyright {
-  text-align: center;
-  font-size: 11px;
-  color: #888;
-  font-family: sans-serif;
-}

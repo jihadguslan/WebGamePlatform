@@ -9,42 +9,6 @@
     box-sizing: border-box;
 }
 
-/* STYLING KHUSUS NAVBAR */
-
-.navbar{
-    
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #261919;
-    padding: 15px 30px;
-}
-.navbar-logo{
-        width: 120px;
-        height: auto;
-        align-items: center;
-    }
-
-.navbar nav{
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-
-.navbar a{
-        text-decoration: none;
-        color: #F7F4E8;
-        font-size: 20px;
-        margin-left: 15px;
-        text-align: center;
-        margin: 10px, 15px;
-    }
-
-.navbar a:hover{
-    color: #50391e;
-    text-decoration:none;
-}
-
 /* STYLING KHUSUS UNTUK GAMEPLAY PAGE AJA */
 
 .main-container{
@@ -173,46 +137,3 @@
     font-size: 18px;
 }
 
-
-/* FOOTER */
-.footer {
-    background-color: #0d0b0c;
-    color: white;
-    padding: 30px 40px;
-    padding-bottom: 80px;
-}
-
-.footer-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
-}
-
-.footer-logo {
-    height: 35px;
-}
-
-.social-links {
-    display: flex;
-    gap: 15px;
-    margin-bottom: 25px;
-}
-
-.social-btn {
-    flex: 1;
-    background-color: #d97706;
-    color: #000;
-    text-decoration: none;
-    text-align: center;
-    padding: 10px;
-    font-weight: bold;
-    border-radius: 4px;
-}
-
-.copyright {
-    text-align: center;
-    font-size: 11px;
-    color: #888;
-    font-family: sans-serif;
-}

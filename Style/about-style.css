@@ -5,82 +5,63 @@
     box-sizing: border-box;
 }
 
-body {
-    font-family: 'Arial Black', sans-serif;
-    background-color: #161b26; /* Navy gelap sesuai desain */
-    color: #ffffff;
-    overflow-x: hidden;
-}
-
 .container {
-    max-width: 1140px;
+    max-width: 1600px;
     margin: 0 auto;
     padding: 0 32px;
 }
 
-.section-heading {
-    font-size: 1.35rem;
-    font-weight: 800;
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
-    margin-bottom: 24px;
+
+.section-title {
+    position: relative;
+    font-size: 1.8rem;
+    display: inline-block;
+    font-weight: bold;
+    margin-bottom: 40px;
+    padding: 0 100px;
 }
 
-/* NAVBAR */
-.navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #0d0b0c;
-    padding: 15px 20px;
-}
-
-.navbar img {
-    height: 50px;
-}
-
-.navbar nav a {
-    color: #fff;
-    text-decoration: none;
-    margin-left: 20px;
-    font-size: 12px;
-    transition: transform 0.2s;
-}
-
-.navbar nav a:hover{
-    color: #414d91;
-    transform: scale(75%);
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 100px;
+    bottom: -10px;
+    width: 40%;
+    height: 4px;
+    background-color: #FDDB00;
 }
 
 /* =========================================
     SECTION 1: ABOUT US
    ========================================= */
 .about-section {
-    padding: 20px 0px;
-    padding-bottom: 120px;
-    background-image: url('Aset/event_playtest_1.jpg');
+    padding: 50px 0px 100px;
     background-size: cover;
     background-position: center;
-    background: 
-    linear-gradient(to bottom, #181e2b 0%, rgba(22, 27, 38, 0.75) 50%, #161b26 100%),
-    url('Aset/event_playtest_1.jpg') center/cover no-repeat;
+    background: linear-gradient(
+        to bottom,
+        #FD8D00 0%,
+        #fd8b0052 30%,
+        #FD8D00 100%
+    ), url('../Aset/event_playtest_1.jpg') center/cover no-repeat;
 }
 
 .about-banner {
-    background-color: #191F2B;
+    background-color: #292520;
     background-position: relative;
-    padding: 44px 0;
+    padding: 50px 0;
 }
 
 .about-content {
     display: flex;
+    flex-direction: row;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-around;
     gap: 60px;
+    max-width: 1200px;
 }
 
 .about-logo-box {
-    flex: 0 0 30%;
     display: flex;
     justify-content: center;
 }
@@ -91,16 +72,20 @@ body {
     height: auto;
 }
 
+.about-divider {
+    background-color: #d8dde659;
+    width: 4px;
+    height: 150px;
+}
 .about-text {
     flex: 1;
     font-family: 'Arial', sans-serif;
 }
 
 .about-text p {
-    font-size: 0.88rem;
+    font-size: 1.1rem;
     line-height: 1.65;
     color: #d8dde6;
-    max-width: 520px;
 }
 
 /* Area gelap redup di bawah About Us (bisa diisi background screenshot game) */
@@ -108,12 +93,76 @@ body {
     height: 280px;
 }
 
+
+/* Team Member Section */
+
+.team-section {
+    padding: 40px 0 110px 0;
+}
+
+.container-team-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: flex-start;
+    gap: 44px;
+    padding-top: 22px;
+}
+
+
+.profil-strip-wrapper {
+    position: relative;
+    padding: 20px 0px 40px 1px;
+}
+
+/* Strip putih membentang dari area container ke ujung kanan layar */
+.profil-white-strip {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 90%;
+    height: 320px;
+    background-color: #292520;
+    z-index: 1;
+}
+
+.member-profil-image {
+    flex: 0 0 210px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+    background-color: #292520;
+    margin-left: 50px;
+}
+
+.member-profil-image img {
+    width: 320px;
+    height: auto;
+    display: block;
+}
+
+.member-info {
+    padding: 30px 10px 0px 0px;
+    display: grid;
+    align-items: start;
+    justify-content: center;
+    gap: 5px;
+}
+
+.member-name {
+    font-size: 1.8rem;
+}
+
+.member-description {
+    margin-top: 10px;
+    font-weight : 160;
+
+}
+
+
 /* =========================================
     SECTION 2: OUR STORY
    ========================================= */
 .story-section {
     padding: 40px 0 110px 0;
-    background-color: #161b26;
 }
 
 .story-strip-wrapper {
@@ -122,13 +171,13 @@ body {
 }
 
 /* Strip putih membentang dari area container ke ujung kanan layar */
-.story-white-strip {
+.story-strip {
     position: absolute;
     top: 0;
     right: 0;
-    width: 92%;
-    height: 170px;
-    background-color: #f4f5f7;
+    width: 90%;
+    height: 320px;
+    background-color: #292520;
     z-index: 1;
 }
 
@@ -144,27 +193,27 @@ body {
 .story-poster {
     flex: 0 0 210px;
     box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
-    background-color: #222;
+    background-color: #292520;
+    margin-left: 70px;
 }
 
 .story-poster img {
-    width: 100%;
+    width: 320px;
     height: auto;
     display: block;
 }
 
 .story-text {
     flex: 1;
-    padding-top: 4px;
+    padding-top: 6px;
 }
 
 .story-text p {
-    font-size: 0.88rem;
+    font-size: 1.3rem;
     line-height: 1.65;
-    color: #1a1e29; /* Teks gelap kontras di atas strip putih */
-    font-weight: 500;
-    max-width: 600px;
-    font-family: 'Arial', sans-serif;
+    color: #ffffff; 
+    font-weight: 300;
+    max-width: 1200px;
 }
 
 /* =========================================
@@ -252,50 +301,6 @@ body {
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
 }
 
-
-/* FOOTER */
-.footer {
-    background-color: #0d0b0c;
-    color: white;
-    padding: 30px 40px;
-    padding-bottom: 80px;
-}
-
-.footer-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
-}
-
-.footer-logo {
-    height: 35px;
-}
-
-.social-links {
-    display: flex;
-    gap: 15px;
-    margin-bottom: 25px;
-}
-
-.social-btn {
-    flex: 1;
-    background-color: #d97706;
-    color: #000000;
-    text-decoration: none;
-    text-align: center;
-    padding: 10px;
-    font-weight: bold;
-    border-radius: 4px;
-}
-
-.copyright {
-    text-align: center;
-    font-size: 11px;
-    color: #888;
-    font-family: sans-serif;
-}
-
 /* =========================================
     RESPONSIVE (HP & TABLET)
    ========================================= */
@@ -316,7 +321,27 @@ body {
         gap: 28px;
     }
 
-    .story-white-strip {
+    .profil-strip-wrapper {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .profil-white-strip {
+        width: 100%;
+        height: 100%;
+    }
+
+    .member-info {
+        padding: 0px 10px 0px 0px;
+        display: grid;
+        align-items: start;
+        justify-content: center;
+        gap: 5px;
+}
+
+
+
+    .story-strip {
         width: 100%;
         height: 100%;
     }
@@ -328,11 +353,14 @@ body {
         padding: 28px 24px;
     }
 
-    .story-poster {
-        flex: 0 0 auto;
-        width: 180px;
-    }
 
+    .story-poster {
+    flex: 0 0 210px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.45);
+    background-color: #292520;
+    margin-left: 70px;
+    
+}
     .cta-title {
         font-size: 1.65rem;
     }

@@ -9,13 +9,14 @@ const gamesDatabase = [
         alih peran manusia di dunia pendidikan dengan cara yang misterius. \
         Tidak semua sistem yang canggih akan luput dari konsekuensinya, dan hal \
         itulah yang akan dihadapi player dalam cerita ini.",
-        game_logo: "Aset/prototech_logo.png",
-        main_capsule: "Aset/prototech_main_capsule.png",
-        vertical_capsule: "Aset/prototech_vertical_capsule.png",
-        screenshot: ["Aset/prototech_screenshot1.png", 
-            "Aset/prototech_screenshot2.png", 
-            "Aset/prototech_screenshot3.png", 
-            "Aset/prototech_screenshot4.png"],
+        status: "In Development",
+        game_logo: "../Aset/prototech_logo.png",
+        main_capsule: "../Aset/prototech_main_capsule.png",
+        vertical_capsule: "../Aset/prototech_vertical_capsule.png",
+        screenshot: ["../Aset/prototech_screenshot1.png", 
+            "../Aset/prototech_screenshot2.png", 
+            "../Aset/prototech_screenshot3.png", 
+            "../Aset/prototech_screenshot4.png"],
         video_trailer: "https://www.youtube.com/embed/0g1J6k5r7xM",
         demo_embed: "https://itch.io/embed-upload/18173901?color=ffe762",
         steam_link: "",
@@ -33,13 +34,14 @@ const gamesDatabase = [
         roguelite genre, creating a gaming experience that is more suspenseful, exciting, \
         and modern. Marble Storm is a physics-based roguelite where classic marble battles \
         meet modern deck-building mechanics.",
-        game_logo: "Aset/marble-storm_logo.png",
-        main_capsule: "Aset/marble-storm_main_capsule.png",
-        vertical_capsule: "Aset/marble_storm_vertical_capsule.png",
-        screenshot: ["Aset/marble-storm_screenshot1.png", 
-            "Aset/marble-storm_screenshot2.png", 
-            "Aset/marble-storm_screenshot3.png", 
-            "Aset/marble-storm_screenshot4.png"],
+        status: "In Development",
+        game_logo: "../Aset/marble-storm_logo.png",
+        main_capsule: "../Aset/marble-storm_main_capsule.png",
+        vertical_capsule: "../Aset/marble_storm_vertical_capsule.png",
+        screenshot: ["../Aset/marble-storm_screenshot1.png", 
+            "../Aset/marble-storm_screenshot2.png", 
+            "../Aset/marble-storm_screenshot3.png", 
+            "../Aset/marble-storm_screenshot4.png"],
         video_trailer: "https://www.youtube.com/embed/0g1J6k5r7xM",
         demo_embed: "https://itch.io/embed-upload/18173901?color=ffe762",
         steam_link: "",
@@ -57,13 +59,14 @@ const gamesDatabase = [
         emphasizes teamwork and communication, as players must split up and cover different \
         areas to achieve their objectives. With its unique mechanics and engaging gameplay, \
         Split by Distance offers a fresh take on cooperative gaming.",
-        game_logo: "Aset/split-by-distance_logo.png",
-        main_capsule: "Aset/split-by-distance_main_capsule.png",
-        vertical_capsule: "Aset/sbd_vertical_capsule.png",
-        screenshot: ["Aset/split-by-distance_screenshot1.png", 
-            "Aset/split-by-distance_screenshot2.png", 
-            "Aset/split-by-distance_screenshot3.png", 
-            "Aset/split-by-distance_screenshot4.png"],
+        status: "In Development",
+        game_logo: "../Aset/split-by-distance_logo.png",
+        main_capsule: "../Aset/split-by-distance_main_capsule.png",
+        vertical_capsule: "../Aset/sbd_vertical_capsule.png",
+        screenshot: ["../Aset/split-by-distance_screenshot1.png", 
+            "../Aset/split-by-distance_screenshot2.png", 
+            "../Aset/split-by-distance_screenshot3.png", 
+            "../Aset/split-by-distance_screenshot4.png"],
         video_trailer: "https://www.youtube.com/embed/0g1J6k5r7xM",
         demo_embed: "https://itch.io/embed-upload/18173901?color=ffe762",
         steam_link: "",
@@ -80,13 +83,14 @@ const gamesDatabase = [
         and tower defense. Players must cultivate crops, manage resources, and defend their farm \
         from various threats. The game challenges players to balance their time and strategy to \
         ensure the survival and prosperity of their farm.",
-        game_logo: "Aset/eternal-cropper_logo.png",
-        main_capsule: "Aset/eternal-cropper_main_capsule.png",
-        vertical_capsule: "Aset/eternal_cropper_vertical_capsule.png",
-        screenshot: ["Aset/eternal-cropper_screenshot1.png", 
-            "Aset/eternal-cropper_screenshot2.png", 
-            "Aset/eternal-cropper_screenshot3.png", 
-            "Aset/eternal-cropper_screenshot4.png"],
+        status: "In Development",
+        game_logo: "../Aset/eternal-cropper_logo.png",
+        main_capsule: "../Aset/eternal-cropper_main_capsule.png",
+        vertical_capsule: "../Aset/eternal_cropper_vertical_capsule.png",
+        screenshot: ["../Aset/eternal-cropper_screenshot1.png", 
+            "../Aset/eternal-cropper_screenshot2.png", 
+            "../Aset/eternal-cropper_screenshot3.png", 
+            "../Aset/eternal-cropper_screenshot4.png"],
         video_trailer: "https://www.youtube.com/embed/0g1J6k5r7xM",
         demo_embed: "https://itch.io/embed-upload/18173901?color=ffe762",
         steam_link: "",
@@ -95,4 +99,19 @@ const gamesDatabase = [
             "font-color": "#FFFFFF"
         }
     },
+]
+
+const newsDatabase = [
+    {
+        id: "marble-storm-v1.3",
+        gameId: "marble-storm",
+        version: "1.3",
+        title: "New Game Release: Marble Storm",
+        date: "15 Juni 2025",
+        summary: "Added some good stuff to the game, including new levels, improved graphics, and enhanced gameplay mechanics.",
+        image: ["Aset/news/marble-storm_release.png"],
+        content: "We are thrilled to announce the release of our latest game, Marble Storm! \
+        This physics-based roguelite combines classic marble battles with modern deck-building mechanics. \
+        Get ready for an exciting and suspenseful gaming experience. Check it out now!"
+    }
 ]

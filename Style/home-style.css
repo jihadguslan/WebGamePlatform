@@ -1,0 +1,442 @@
+.container {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.section-heading {
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+
+/* Section Hero */
+.hero-section{
+    position: relative;
+    height: 100vh; /* Tinggi penuh viewport */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background : linear-gradient(to bottom, #FD8D00 0%, #fd8b009f 50%, #FD8D00 100%),
+    url('../Aset/image 5.png') center/cover no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+/* Hero */
+
+.hero-logo img{
+    width: 250px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 2;
+    font-weight: 1000;
+    font-size: 1.15rem;
+}
+
+/* Milestone */
+
+.milestone-section {
+    align-items: center;
+    justify-content: center;
+}
+
+.section-title {
+    position: relative;
+    font-size: 1.8rem;
+    display: inline-block;
+    font-weight: bold;
+    margin-bottom: 40px;
+    padding: 0 100px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 100px;
+    bottom: -10px;
+    width: 40%;
+    height: 4px;
+    background-color: #FDDB00;
+}
+
+.milestone-container {
+    padding: 60px 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: #292520; /* Navy gelap sesuai desain */
+    color: #ffffff;
+    text-align: center;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+.milestone-description {
+    font-size: 0.8rem;
+    font-weight: 300;
+    
+    margin-top: 10px;
+}
+
+.milestone-number {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Working */
+
+.current-working-section {
+    padding: 140px 0;
+    align-items: center;
+}
+
+.working-showcase {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    gap: 40px;
+    margin-top: 10px;
+    padding-left: 54px;
+}
+
+.poster-stack {
+    position: relative;
+    width: 300px;
+    height: 420px;
+    flex-shrink: 2;
+    z-index: 3;
+}
+
+.stack-card {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    box-shadow: 0 16px 12px rgba(0, 0, 0, 0.3);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease, filter 0.35s ease;
+}
+
+.stack-card.active {
+    z-index: 3;
+    opacity: 1;
+    filter: brightness(1);
+    transform: translateX(0px) scale(1);
+}
+
+.stack-card.next {
+    z-index: 2;
+    transform: translateX(-55px) scale(0.88);
+    opacity: 0.92;
+    filter: brightness(0.95);
+}
+
+.stack-card.next:hover {
+    transform: translateX(-80px) scale(0.9);
+    filter: brightness(0.93)
+}
+
+.stack-card.hidden {
+    z-index: 1;
+    transform: translateX(-60px) scale(0.8);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.working-info-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 44px 48px 44px 56px;
+    margin-left: -54px; /* Sedikit masuk ke belakang poster */
+    flex: 1;
+    min-height: 295px;
+    max-width: 1200px;
+    background-color:#292520;
+    gap: 24px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.3);
+    z-index: 2;
+}
+
+
+.working-info-content {
+    transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.working-info-content.fade-out {
+    opacity: 0;
+    transform: translateY(6px);
+}
+
+.working-info-content h3 {
+    font-size: 1.85rem;
+    font-weight: 900;
+    font-style: italic;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.game-genre {
+    font-family: 'Arial', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    font-style: italic;
+    color: #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.game-desc {
+    font-family: 'Arial', sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: #d4d4d4;
+    max-width: 560px;
+}
+
+
+/* OFFERS */
+
+.offers-section {
+    padding: 20px 0px 50px;
+}
+
+.offers-box {
+    margin-top: 20px;
+}
+
+.offers-content {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+    justify-content: center;
+    background-color: #292520;
+    padding: 44px 60px;
+}
+
+.offers-item {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0px 40px;
+}
+
+.offers-title {
+    font-size: 1.15rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.offers-middle-icon {
+    margin: 30px;
+    width: 140px;
+    height: auto;
+}
+
+.offers-middle-icon img {
+    width: 120px;
+    height: auto;
+}
+
+
+
+/* =========================================
+    SECTION 3: CTA (CHECK OUT OUR GAMES)
+   ========================================= */
+.cta-section {
+    position: relative;
+    height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    /* Ganti url dengan gambar kolase miring game-game kamu */
+    background: url('../Aset/game_collage.png') center/cover no-repeat;
+}
+
+.cta-bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        #FD8D00 0%,
+        #fd8b0060 30%,
+        #FD8D00 100%
+    );
+    z-index: 1;
+}
+
+.cta-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 20px;
+}
+
+.cta-title {
+    font-size: 2.35rem;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: 1px;
+    color: #ffffff;
+    margin-bottom: 32px;
+    text-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+}
+
+/* Tombol HERE! + Aksen Segitiga Oranye */
+.cta-btn-wrapper {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cta-btn-wrapper:hover {
+    transform: scale(1.06);
+}
+
+.cta-accent-shape {
+    position: absolute;
+    top: -12px;
+    left: -24px;
+    right: -24px;
+    bottom: -10px;
+    background-color: #f37021; /* Oranye cerah sesuai mockup */
+    clip-path: polygon(16% 0%, 100% 38%, 88% 100%, 0% 82%);
+    z-index: 1;
+    transition: transform 0.25s ease;
+}
+
+.cta-btn-wrapper:hover .cta-accent-shape {
+    transform: rotate(-2deg) scale(1.04);
+}
+
+.cta-btn-box {
+    position: relative;
+    z-index: 2;
+    display: inline-block;
+    background-color: #161b26;
+    color: #ffffff;
+    font-size: 1.55rem;
+    font-weight: 800;
+    font-style: italic;
+    padding: 12px 44px;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+}
+
+/* =========================================
+    RESPONSIVE (HP & TABLET)
+   ========================================= */
+@media (max-width: 768px) {
+        .navbar {
+        padding: 0 20px;
+        gap: 20px;
+        justify-content: space-between;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .hero-section{
+        position: relative;
+        height: 60vh; /* Tinggi penuh viewport */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background : linear-gradient(to bottom, #FD8D00 0%, #fd8b009f 50%, #FD8D00 100%),
+        url('../Aset/event_playtest_1.jpg') center/cover no-repeat;
+        background-size: cover;
+        background-position: center;
+        color: #ffffff;
+        overflow: hidden;
+    }
+
+    .section-title {
+        position: relative;
+        font-size: 1.8rem;
+        display: inline-block;
+        font-weight: bold;
+        margin-bottom: 40px;
+        padding: 0 60px;
+    }
+
+    .section-title::after {
+        content: '';
+        position: absolute;
+        left: 60px;
+        bottom: -10px;
+        width: 40%;
+        height: 4px;
+        background-color: #FDDB00;
+    }
+
+    .working-showcase {
+        flex-direction: column;
+        padding-left: 0;
+        margin-top: 20px;
+    }
+
+    .poster-stack {
+        width: 220px;
+        height: 300px;
+        flex-shrink: 0;
+        z-index: 3;
+    }
+
+    .working-info-box {
+        margin-left: 0;
+        margin-top: -120px;
+        padding: 100px 30px 50px 30px;
+        width: 100%;
+    }
+
+    .offers-content {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: center;
+        background-color: #292520;
+        padding: 44px 60px;
+    }
+
+    
+    .offers-item {
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 40px 60px;
+    }
+
+    .cta-title {
+        font-size: 1.65rem;
+    }
+}
