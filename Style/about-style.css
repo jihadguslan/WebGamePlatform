@@ -12,25 +12,6 @@
 }
 
 
-.section-title {
-    position: relative;
-    font-size: 1.8rem;
-    display: inline-block;
-    font-weight: bold;
-    margin-bottom: 40px;
-    padding: 0 100px;
-}
-
-.section-title::after {
-    content: '';
-    position: absolute;
-    left: 100px;
-    bottom: -10px;
-    width: 40%;
-    height: 4px;
-    background-color: #FDDB00;
-}
-
 /* =========================================
     SECTION 1: ABOUT US
    ========================================= */

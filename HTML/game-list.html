@@ -12,45 +12,22 @@
 <body onload="loadGameList()">
   
   <!-- NAVBAR -->
-  <header class="navbar">
-    <a href="index.html">
-        <img src="../Aset/omo-logo.png"alt="OMO Studio">
-    </a>
-    <nav>
-        <a href="index.html">HOME</a>
-        <a href="news.html">NEWS</a>
-        <a href="game-list.html">GAMES</a>
-        <a href="merch.html">MERCH</a>
-        <a href="career.html">CAREER</a>
-        <a href="about.html">ABOUT</a>
-        </nav>
-  </header>
+  <div id="navbar-placeholder"></div>
 
   <section class="page-body">
-    <section class="games-container">
-      <h1 class="page-title" data-aos="fade-down" data-aos-duration="1000">OUR GAMES</h1>
-      <div class="game-list-class" id="game-list" data-aos="fade-up" data-aos-duration="1000">
-        <!-- Game items will be dynamically inserted here -->
+    <section class="games-list-section">
+      <h1 class="section-title" data-aos="fade-down" data-aos-duration="1000">OUR GAMES</h1>
+      <div class="game-container">
+        <div class="game-list-box" id="game-list" data-aos="fade-up" data-aos-duration="1000">
+          <!-- Game items will be dynamically inserted here -->
+        </div>
       </div>
     </section>
   </section>
-  
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="footer-top">
-      <img src="../Aset/omo-logo.png" alt="OMO Studio" class="footer-logo">
-      <span class="footer-title">FOLLOW OUR JOURNEY!</span>
-    </div>
 
-    <div class="social-links" aos-all>
-      <a href="#" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="100" data-tilt>DISCORD</a>
-      <a href="#" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="200" data-tilt>YOUTUBE</a>
-      <a href="#" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="300" data-tilt>INSTAGRAM</a>
-      <a href="#" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="400" data-tilt>TIKTOK</a>
-    </div>
-
-    <p class="copyright">&copy; 2026 OMO Studio. All rights reserved.</p>
-  </footer>
+  <div id="footer-placeholder"></div>
+    
+  <script src="../Logic/global-logic.js"></script>
   <script type="text/javascript" src="../Logic/vanila-tilt.js"></script>
   <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
   <script>

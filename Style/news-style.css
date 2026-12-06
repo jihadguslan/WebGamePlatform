@@ -3,22 +3,94 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: 'Arial Black', sans-serif;
+  font-family: 'Inter', sans-serif;
 }
 
 
 .page-body {
   background-color: #FD8D00; /* Warna kuning latar belakang */
   color: #ffffff;
-  padding: 20px;
+  padding: 70px 20px;
 }
+
+.news-item-title {
+  align-items: center;
+  text-align: center;
+  padding: 300px 0px;
+}
+
+.news-list {
+  padding: 0px 90px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
 .news-item {
-  background-color: #fd8b0000; /* Warna kuning latar belakang */
+  display: flex;
+  flex-direction: column;
+  background-color: #292520; /* Warna kuning latar belakang */
   color: #fcfcfc;
   padding: 20px;
   margin-bottom: 20px;
-  border-radius: 8px;
-  border-color: #FDDB00;
-  box-shadow: 0 0px 8px #FDDB00;
+  box-shadow: 0 0px 8px #292520;
 }
+
+.news-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 100px;
+}
+
+.game-title {
+  font-family: 'Inter', sans-serif;
+  font-weight: 300px;
+}
+
+.news-date {
+  font-family: 'Inter', sans-serif;
+  font-weight: 20px;
+}
+
+.news-gallery-single {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.news-gallery-single img {
+  justify-content: space-between;
+  width: 300px;
+  height: auto;
+  margin: 20px 0px;
+}
+
+.news-gallery-multi {
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin: 20px 0px;
+  gap: 5px
+}
+
+.news-gallery-multi img {
+  width: 180px;
+  height: auto;
+  display : flex
+}
+
+.news-summary {
+  font-family: 'Inter', sans-serif;
+  font-weight: 200px;
+}
+
+.news-content {
+  margin-top: 10px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 50px;
+  font-style: normal;
+  font-size: 0.95rem;
+}
+
 

@@ -21,17 +21,22 @@
   margin: 10px;
   color: #faf8f8;
 }
+
+.games-list-section {
+  padding: 40px;
+}
+
 .game-container {
-  padding: 100px;
+  padding: 0px 100px;
   text-align: center;
 }
 
 
-.game-list-class {
+.game-list-box {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 20px;
-  padding: 20px;
+  padding: 80px, 100px;
 }
 
 .game-card {

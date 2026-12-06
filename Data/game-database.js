@@ -105,13 +105,47 @@ const newsDatabase = [
     {
         id: "marble-storm-v1.3",
         gameId: "marble-storm",
-        version: "1.3",
+        version: "v1.3",
         title: "New Game Release: Marble Storm",
         date: "15 Juni 2025",
         summary: "Added some good stuff to the game, including new levels, improved graphics, and enhanced gameplay mechanics.",
-        image: ["Aset/news/marble-storm_release.png"],
+        image: ["../Aset/News/marble_storm_news1.png", "../Aset/image 6.png","../Aset/image 6.png"],
         content: "We are thrilled to announce the release of our latest game, Marble Storm! \
         This physics-based roguelite combines classic marble battles with modern deck-building mechanics. \
         Get ready for an exciting and suspenseful gaming experience. Check it out now!"
+    },
+    {
+        id: "prototech-v1.1",
+        gameId: "prototech",
+        version: "v1.1",
+        title: "New Update! CCTV and MART mechanics",
+        date: "2 Agustus 2026",
+        summary: "Added mechanics detailing and cctv feature with monitor",
+        image: ["../Aset/News/prototech_news1.png"],
+        content: "Finally we added this mechanics, where this could be one of several last update for demo. \
+        We want tell you that demo will outcome to steam at November, so meet you there!"
+    },
+    {
+        id: "marble-storm-v1.3",
+        gameId: "marble-storm",
+        version: "v1.3",
+        title: "New Game Release: Marble Storm",
+        date: "15 Juni 2025",
+        summary: "Added some good stuff to the game, including new levels, improved graphics, and enhanced gameplay mechanics.",
+        image: ["../Aset/News/marble_storm_news1.png"],
+        content: "We are thrilled to announce the release of our latest game, Marble Storm! \
+        This physics-based roguelite combines classic marble battles with modern deck-building mechanics. \
+        Get ready for an exciting and suspenseful gaming experience. Check it out now!"
+    },
+    {
+        id: "prototech-v1.1",
+        gameId: "prototech",
+        version: "v1.1",
+        title: "New Update! CCTV and MART mechanics",
+        date: "2 Agustus 2026",
+        summary: "Added mechanics detailing and cctv feature with monitor",
+        image: ["../Aset/News/prototech_news1.png"],
+        content: "Finally we added this mechanics, where this could be one of several last update for demo. \
+        We want tell you that demo will outcome to steam at November, so meet you there!"
     }
 ]

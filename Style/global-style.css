@@ -5,7 +5,7 @@
     box-sizing: border-box;
 }
 
-.body-page{
+.body-page {
     background-size: 100% auto;
     background-position: top center;
     background-repeat: no-repeat;
@@ -16,12 +16,19 @@
 
 /* NAVBAR */
 
+.navbar-placeholder {
+    position: absolute;
+}
+
 .navbar{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #130505;
-    padding: 10px 30px;
+    background: linear-gradient(to bottom,
+    #130505 0%,
+    #130505 90%,
+    #FD8D00 100%); 
+    padding: 10px 30px 20px;
     position: sticky;
 }
 
@@ -64,11 +71,33 @@
 main {
   flex: 1; /* Mengisi sisa ruang kosong agar footer terdorong ke bawah */
 }
+
+
+.section-title {
+    position: relative;
+    font-size: 1.8rem;
+    display: inline-block;
+    font-weight: bold;
+    margin-bottom: 40px;
+    padding: 0 250px;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 240px;
+    bottom: -10px;
+    width: 20%;
+    height: 4px;
+    background-color: #FDDB00;
+}
+
+
 /* FOOTER */
 .footer {
     background-color: #130505;
     color: white;
-    padding: 30px 40px;
+    padding: 30px 100px;
     padding-bottom: 80px;
     overflow-x: hidden;
 }
