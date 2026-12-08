@@ -1,55 +1,43 @@
-d
 function loadMerch() {
-    const newsListContainer = document.getElementById('news-box');
-    let imageHTML = '';
-    let htmlNews = "";
-    merchandiseDatabase.forEach((merch, index) => {
-        if (merch.image && merch.image.length > 0) {
-            const galleryClass = merch.image.length > 1 ? 'news-gallery-multi' : 'news-gallery-single';
-            const imageTags = merch.image.map(img => `<img src="${img}" alt="${merch.title} Image" loading="lazy">`).join('');
-            imageHTML = `<div class="${galleryClass}">${imageTags}</div>`;
-        }
+    const merchContainer = document.getElementById("merch-box");
+    if (!merchContainer) return;
 
-        const merchData = merchandiseDatabase.find(game => game.id === merch.gameId) || '';
-        htmlNews += `
-            <div class="merch-item" id="merch-${index}"
-            data-aos="fade-up" data-aos-duration="1000">
-                <div class="merch-icon-box">
-                    <div class="merch-background></div>
-                    <div class="merch-name></div>
-                    <div class="merch-icon></div>
-                </div>
-                <div class="merch-action">
-                    <div class="merch-price></div>
-                    <div class="merch-cart-button></div>
-                    <div class="merch-buy-button></div>
-                </div>
+    let htmlMerch = "";
+
+    merchDatabase.forEach((merch, index) => {
+        // Format harga otomatis jadi "Rp. 52.000"
+        const formattedPrice = `Rp. ${merch.price.toLocaleString("id-ID")}`;
+
+        // Cek status stok (opsional: kalau Sold Out tombolnya bisa beda tampilan)
+        const isSoldOut = merch.status !== "Available";
+        const buyText = isSoldOut ? "SOLD OUT" : "BUY";
+        const disabledClass = isSoldOut ? "disabled" : "";
+
+        htmlMerch += `
+        <div class="merch-item" id="merch-${index}" data-aos="fade-up" data-aos-duration="1000">
+            <div class="merch-icon-box">
+            <div class="merch-background"></div>
+            <div class="merch-name">${merch.category}</div>
+            <img src="${merch.icon}" alt="${merch.name}" class="merch-icon" loading="lazy">
             </div>
-    `;});
 
-    newsListContainer.innerHTML = htmlNews;
-    }
+            <p class="merch-product-title">${merch.name}</p>
 
+            <div class="merch-action">
+            <div class="merch-price">${formattedPrice}</div>
+            <button class="merch-cart-button ${disabledClass}" onclick="addToCart('${merch.id}')" title="Add to Cart">
+                🛒
+            </button>
+            <button class="merch-buy-button ${disabledClass}" onclick="buyMerch('${merch.id}')">
+                ${buyText}
+            </button>
+            </div>
+        </div>
+        `;
+    });
 
-function applyDominantColor(index) {
-    const img = document.getElementById(`game-image-${index}`);
-    const card = document.getElementById(`card-${index}`);
-
-    // Pastikan gambar sudah benar-benar ter-load & bisa diakses
-    if (img.complete) {
-        try {
-        const rgb = colorThief.getColor(img); // Mengembalikan array [r, g, b]
-        
-        // Pasang warna dominan ke background kartu (atau bagian border/tombol)
-        card.style.backgroundColor = `rgb(${rgb[0]}, ${rgb[1]}, ${rgb[2]})`;
-        
-        // Opsional: Bikin aksen warna transparan / lebih gelap untuk teks/overlay
-        card.style.borderColor = `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, 0.8)`;
-        } catch (e) {
-        console.log("Gagal mengambil warna gambar:", e);
-        }
-    }
+    merchContainer.innerHTML = htmlMerch;
 }
 
-
-
+// Jalankan otomatis saat halaman selesai dimuat
+document.addEventListener("DOMContentLoaded", loadMerch);

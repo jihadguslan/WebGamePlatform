@@ -10,45 +10,18 @@
 </head>
 
 <body onload="loadMerch()">
-    <!-- NAVBAR -->
-    <header class="navbar">
-        <a href="index.html">
-                <img src="../Aset/omo-logo.png"alt="OMO Studio">
-        </a>
-        <nav>
-        <a href="index.html">HOME</a>
-        <a href="news.html">NEWS</a>
-        <a href="game-list.html">GAMES</a>
-        <a href="../HTML/merch.html">MERCH</a>
-        <a href="../HTML/career.html">CAREER</a>
-        <a href="../HTML/about.html">ABOUT</a>
-        </nav>
-    </header>
+
+    <div id="navbar-placeholder"></div>
 
     <section class="page-body">
-        <section class="news-section">
+        <section class="merch-section">
             <h1 class="section-title">MERCHANDISE</h1>
-            <div id="news-box" class="news-list">
-                <h1 class="news-item-title">COMING SOON</h1>
-            </div>
+            <div class="merch-grid" id="merch-box"></div>
         </section>
     </section>
 
-    <footer class="footer">
-        <div class="footer-top">
-            <img src="../Aset/omo-logo.png" alt="OMO Studio" class="footer-logo">
-            <span class="footer-title">FOLLOW OUR JOURNEY!</span>
-        </div>
+    <div id="footer-placeholder"></div>
 
-        <div class="social-links" aos-all>
-            <a href="#" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="100" data-tilt>DISCORD</a>
-            <a href="#" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="200" data-tilt>YOUTUBE</a>
-            <a href="#" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="300" data-tilt>INSTAGRAM</a>
-            <a href="#" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="400" data-tilt>TIKTOK</a>
-        </div>
-
-        <p class="copyright">&copy; 2026 OMO Studio. All rights reserved.</p>
-    </footer>
     <script src="../Data/merchandise-database.js"></script>
     <script src="../Logic/global-logic.js"></script>
     <script src="../Logic/merch-spawner.js"></script>
