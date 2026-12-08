@@ -136,3 +136,21 @@ main {
     color: #888;
     font-family: sans-serif;
 }
+
+
+@media (max-width: 600px) {
+    .footer {
+        background-color: #130505;
+        color: white;
+        padding: 30px 50px;
+        padding-bottom: 80px;
+        overflow-x: hidden;
+    }
+
+    .social-links {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+}
