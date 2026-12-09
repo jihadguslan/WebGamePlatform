@@ -17,7 +17,7 @@ function startDemo() {
     }
     const container = document.getElementById('game-embed-container');
     container.innerHTML = `
-        <iframe src="${currentGame.demo_embed}" width="100%" height="100%" frameborder="0" allowfullscreen allow="cross-origin-isolated></iframe>
+        <iframe src="${currentGame.demo_embed}" width="100%" height="100%" frameborder="0" allow="cross-origin-isolated" allowfullscreen></iframe>
     `;
 }
 
