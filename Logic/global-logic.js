@@ -8,14 +8,13 @@ document.addEventListener("DOMContentLoaded", () => {
     navbarTarget.innerHTML = `
         <header class="navbar">
         <a href="index.html">
-        <img src="../Aset/omo-logo.png"alt="OMO Studio">
+        <img src="../Aset/omo-logo.png"alt="OMO Studio" class="navbar-logo">
         </a>
         <nav>
         <a href="index.html">HOME</a>
         <a href="news.html">NEWS</a>
         <a href="game-list.html">GAMES</a>
         <a href="merch.html">MERCH</a>
-        <a href="career.html">CAREER</a>
         <a href="about.html">ABOUT</a>
         </nav>
         </header>`;
@@ -36,10 +35,10 @@ document.addEventListener("DOMContentLoaded", () => {
         <span class="footer-title">FOLLOW OUR JOURNEY!</span>
         </div>
         <div class="social-links" aos-all>
-        <a href="${socialLinks.discord}" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="100" data-tilt>DISCORD</a>
-        <a href="${socialLinks.youtube}" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="200" data-tilt>YOUTUBE</a>
-        <a href="${socialLinks.instagram}" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="300" data-tilt>INSTAGRAM</a>
-        <a href="${socialLinks.tiktok}" class="social-btn" data-aos="zoom-out" data-aos-duration="500" data-aos-delay="400" data-tilt>TIKTOK</a>
+        <a href="${socialLinks.discord}" class="social-btn">DISCORD</a>
+        <a href="${socialLinks.youtube}" class="social-btn">YOUTUBE</a>
+        <a href="${socialLinks.instagram}" class="social-btn">INSTAGRAM</a>
+        <a href="${socialLinks.tiktok}" class="social-btn">TIKTOK</a>
         </div>
         <p class="copyright">&copy; 2026 OMO Studio. All rights reserved.</p>
         </footer>`;

@@ -43,7 +43,7 @@ const gamesDatabase = [
             "../Aset/marble-storm_screenshot3.png", 
             "../Aset/marble-storm_screenshot4.png"],
         video_trailer: "https://www.youtube.com/embed/0g1J6k5r7xM",
-        demo_embed: "https://itch.io/embed-upload/18173901?color=ffe762",
+        demo_embed: "../Game/Marble Storm/index.html",
         steam_link: "",
         color_style: {
             "bg-color": "#F7E800",

@@ -34,10 +34,10 @@
 
 
 .navbar-logo{
-        width: 20px;
-        height: auto;
-        align-items: center;
-    }
+    width: 120px;
+    height: auto;
+    align-items: center;
+}
 
 .navbar nav{
     display: flex;
